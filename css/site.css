@@ -1,0 +1,95 @@
+/* LogoStack Estúdio */
+/* Layout: one column that reads like a studio's front page — hero, the game, how we work, about, contact.
+     Single committed look: night-sky navy with the game's sky blue, car red and coin gold. */
+  :root {
+    --night: #0e1631;
+    --night-2: #16224a;
+    --panel: #1b2a59;
+    --line: rgba(173, 196, 255, 0.16);
+    --ink: #eef3ff;
+    --muted: #a9b6d8;
+    --sky: #4fb3ff;
+    --red: #e8452c;
+    --gold: #ffcf3a;
+    --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --pixel: "Press Start 2P", ui-monospace, monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--night); color: var(--ink); font: 16px/1.65 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--sky); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: rgba(14, 22, 49, 0.86); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 11; background: var(--night); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .8rem; }
+  .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font: 700 1.15rem var(--display); letter-spacing: -.01em; }
+  .mark { width: 30px; height: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .mark i { background: var(--sky); border-radius: 1px; } .mark i:nth-child(5) { background: var(--red); } .mark i:nth-child(1), .mark i:nth-child(9) { background: var(--gold); }
+  nav.links { display: flex; gap: 1.2rem; font-size: .92rem; flex-wrap: wrap; }
+  nav.links a { color: var(--muted); text-decoration: none; } nav.links a:hover { color: var(--ink); }
+
+  .hero { padding-block: 4.5rem 3rem; display: grid; gap: 2rem; }
+  .eyebrow { font: 400 .62rem var(--pixel); color: var(--gold); letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font: 700 clamp(2.2rem, 6vw, 4rem)/1.05 var(--display); margin: .8rem 0 1rem; letter-spacing: -.02em; text-wrap: balance; max-width: 18ch; }
+  .lede { color: var(--muted); font-size: 1.12rem; max-width: 58ch; margin: 0; }
+
+  section { padding-block: 3.5rem; border-top: 1px solid var(--line); }
+  h2 { font: 700 clamp(1.6rem, 3.5vw, 2.3rem)/1.15 var(--display); margin: .6rem 0 1rem; letter-spacing: -.01em; text-wrap: balance; }
+
+  .game { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; }
+  .game figure { margin: 0; }
+  .game .cover { width: 100%; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin-top: .6rem; }
+  .shots img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .app-id { display: flex; align-items: center; gap: .9rem; }
+  .app-id img { width: 64px; height: 64px; border-radius: 14px; }
+  .app-id h3 { font: 700 1.5rem var(--display); margin: 0; }
+  .app-id p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .facts { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: .5rem; }
+  .facts li { padding-left: 1.4rem; position: relative; }
+  .facts li::before { content: ""; position: absolute; left: 0; top: .55em; width: .55rem; height: .55rem; background: var(--gold); }
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
+  .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.1rem; border-radius: 8px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--panel); }
+  .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+  .badge { font: 400 .55rem var(--pixel); color: var(--night); background: var(--gold); padding: .35rem .5rem; border-radius: 3px; letter-spacing: .04em; }
+  .story { margin-top: 1.4rem; padding: 1rem 1.1rem; border-left: 3px solid var(--sky); background: var(--night-2); color: var(--muted); border-radius: 0 8px 8px 0; }
+
+  .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+  .principles h3 { font: 700 1.1rem var(--display); margin: 0 0 .4rem; }
+  .principles p { margin: 0; color: var(--muted); }
+  .principles .n { font: 400 .6rem var(--pixel); color: var(--sky); }
+
+  .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+  .about p { color: var(--muted); max-width: 60ch; }
+  dl.company { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; font-size: .95rem; }
+  dl.company dt { color: var(--muted); } dl.company dd { margin: 0; }
+
+  .contact { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1rem; }
+  .copy { font: inherit; cursor: pointer; }
+
+  .policy { max-width: 44rem; }
+  .policy h3 { font: 700 1.1rem var(--display); margin: 1.6rem 0 .3rem; }
+  .policy p { color: var(--muted); margin: 0; }
+  .back { display: inline-block; margin-bottom: 1rem; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; color: var(--muted); font-size: .88rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 760px) {
+    .game, .about { grid-template-columns: 1fr; }
+    .principles { grid-template-columns: 1fr; }
+    .hero { padding-block: 3rem 2rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .cover { transition: transform .4s ease; } .cover:hover { transform: translateY(-3px); }
+  }
+
+  .note { color: var(--muted); font-size: .95rem; margin-top: 1rem; }
+  .policy hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
+  .policy ul { color: var(--muted); padding-left: 1.2rem; }

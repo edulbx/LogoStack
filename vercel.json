@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/privacidade", "destination": "/luccar/privacidade", "permanent": true },
+    { "source": "/privacy", "destination": "/luccar/privacidade#en", "permanent": true },
+    { "source": "/luccar/privacy", "destination": "/luccar/privacidade#en", "permanent": true }
+  ]
+}
