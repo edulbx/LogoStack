@@ -81,8 +81,15 @@
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
   footer a { color: var(--muted); }
 
+  .apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+  .app-card { display: grid; gap: 1rem; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--night-2); color: var(--ink); text-decoration: none; }
+  .app-card > img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .app-card p { color: var(--muted); }
+  .app-card:hover { border-color: var(--sky); }
+  .foot-links a { white-space: nowrap; }
+
   @media (max-width: 760px) {
-    .game, .about { grid-template-columns: 1fr; }
+    .game, .about, .apps { grid-template-columns: 1fr; }
     .principles { grid-template-columns: 1fr; }
     .hero { padding-block: 3rem 2rem; }
   }

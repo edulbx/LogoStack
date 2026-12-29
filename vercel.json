@@ -2,8 +2,30 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/privacidade", "destination": "/luccar/privacidade", "permanent": true },
-    { "source": "/privacy", "destination": "/luccar/privacidade#en", "permanent": true },
-    { "source": "/luccar/privacy", "destination": "/luccar/privacidade#en", "permanent": true }
+    {
+      "source": "/privacidade",
+      "destination": "/luccar/privacidade",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/luccar/privacidade#en",
+      "permanent": true
+    },
+    {
+      "source": "/luccar/privacy",
+      "destination": "/luccar/privacidade#en",
+      "permanent": true
+    },
+    {
+      "source": "/braco-modal/privacy",
+      "destination": "/braco-modal/privacidade#en",
+      "permanent": true
+    },
+    {
+      "source": "/biblia-ai/privacy",
+      "destination": "/biblia-ai/privacidade#en",
+      "permanent": true
+    }
   ]
 }
